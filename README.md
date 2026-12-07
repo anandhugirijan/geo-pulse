@@ -9,6 +9,11 @@
 ![Plotly](https://img.shields.io/badge/Plotly-Visualization-3F4F75)
 ![Version](https://img.shields.io/badge/Version-0.1-14B8A6)
 
+[![Live Demo](https://img.shields.io/badge/Launch_Live_Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://geo-pulse-anandhu.streamlit.app/)
+
+**[Explore the live interactive dashboard](https://geo-pulse-anandhu.streamlit.app/)**
+
+
 ## Project Overview
 
 GEO Pulse is an AI search visibility and Generative Engine 
